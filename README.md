@@ -18,8 +18,6 @@ A modern and feature-rich To-Do List application designed to help users organize
 ## 🛠️ Tech Stack
 
 - Frontend: HTML, CSS, JavaScript
-- Backend: (Add if applicable)
-- Database: (Add if applicable)
 - Version Control: Git & GitHub
 
 ## 🚀 Installation
