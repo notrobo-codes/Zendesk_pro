@@ -39,6 +39,7 @@ cd Zendesk_pro
 
 ```bash
 python3 -m http.server 8000
+
 ```
 
 Or simply open `index.html` in your browser.
